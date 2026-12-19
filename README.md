@@ -121,6 +121,10 @@ The workflow installs dependencies, runs typecheck and lint, builds the applicat
 production output. Run `npm test` locally before submitting a change; integration tests are not currently
 part of that workflow. The real-time backend requires WebSocket support from its hosting environment.
 
+Upstash archives free databases that go a while without traffic. A daily Vercel Schedule (`redis-keepalive`
+in `vercel.json`) runs the private function `api/keepalive.ts`, which writes one expiring key so the database
+stays active even between retros. Check its runs in the project's **Schedules** tab.
+
 ## Known limitations
 
 - **Lightweight identities.** Browser-stored IDs are intended for teams that trust each other. They are not authenticated accounts; using another browser or clearing storage changes your identity.
