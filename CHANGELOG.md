@@ -12,6 +12,7 @@
 - Hide card content and authors from other participants until the host reveals them; authors still see
   their own cards and the host sees everything. The reveal plays a flip-and-glow effect for everyone, and
   ending the retro reveals any hidden cards so the report is complete.
+- Touch Redis daily through a private Vercel Schedule so the free Upstash database is never archived for inactivity.
 
 ## 0.2.0 — 2026-10-30
 
